@@ -1,0 +1,162 @@
+%%
+%% This is file `beamercolorthememetropolis.sty',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% beamercolorthememetropolis.dtx  (with options: `package')
+%% ---------------------------------------------------------------------------
+%% Copyright 2015 Matthias Vogelgesang and the LaTeX community. A full list of
+%% contributors can be found at
+%% 
+%%     https://github.com/matze/mtheme/graphs/contributors
+%% 
+%% and the original template was based on the HSRM theme by Benjamin Weiss.
+%% 
+%% This work is licensed under a Creative Commons Attribution-ShareAlike 4.0
+%% International License (https://creativecommons.org/licenses/by-sa/4.0/).
+%% ---------------------------------------------------------------------------
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamercolorthememetropolis}[2017/01/23 Metropolis color theme]
+\RequirePackage{pgfopts}
+\pgfkeys{
+  /metropolis/color/block/.cd,
+    .is choice,
+    transparent/.code=\metropolis@block@transparent,
+    fill/.code=\metropolis@block@fill,
+}
+\pgfkeys{
+  /metropolis/color/background/.cd,
+    .is choice,
+    dark/.code=\metropolis@colors@dark,
+    light/.code=\metropolis@colors@light,
+}
+\newcommand{\metropolis@color@setdefaults}{
+  \pgfkeys{/metropolis/color/.cd,
+    background=light,
+    block=transparent,
+  }
+}
+\definecolor{mDarkBrown}{HTML}{604c38}
+\definecolor{mDarkTeal}{HTML}{23373b}
+\definecolor{mLightBrown}{HTML}{EB811B}
+\definecolor{mLightGreen}{HTML}{14B03D}
+\definecolor{ign}{HTML}{90C149}% IGN green
+\definecolor{brightign}{HTML}{9CC85D}
+\definecolor{darkign}{HTML}{2DC398}
+\setbeamercolor{structure}{fg=ign}
+\setbeamercolor{frametitle}{fg=white}
+\definecolor{complementary}{HTML}{3993F3}
+\definecolor{darkcomplementary}{HTML}{472AD6}
+\definecolor{oGreen}{RGB}{0, 96, 0}
+
+\newcommand{\metropolis@colors@dark}{
+  \setbeamercolor{ign text}{%
+    fg=black!2,
+    bg=ign
+  }
+  \usebeamercolor[fg]{ign text}
+}
+\newcommand{\metropolis@colors@light}{
+  \setbeamercolor{ign text}{%
+    fg=ign,
+    bg=black!2
+  }
+}
+\setbeamercolor{alerted text}{%
+  fg=darkcomplementary
+}
+\setbeamercolor{example text}{%
+  fg=oGreen
+}
+\setbeamercolor{titlelike}{fg=ign text.fg, use=ign text, parent=ign text}
+\setbeamercolor{author}{fg=ign text.fg!50!black, use=ign text, parent=ign text}
+\setbeamercolor{date}{fg=ign text.fg!50!black, use=ign text, parent=ign text}
+\setbeamercolor{institute}{fg=ign text.fg!50!black, use=ign text, parent=ign text}
+\setbeamercolor{structure}{fg=ign text.fg!50!black, use=ign text, fg=ign text.fg}
+\setbeamercolor{palette primary}{%
+  use=ign text,
+  fg=ign text.bg,
+  bg=ign text.fg
+}
+\setbeamercolor{frametitle}{%
+  use=palette primary,
+  parent=palette primary
+}
+\setbeamercolor{section in head/foot}{
+  fg=normal text.bg,
+  bg=structure.fg
+}
+\setbeamercolor{progress bar}{%
+  use=alerted text,
+  fg=alerted text.fg,
+  bg=alerted text.fg!50!black!30
+}
+\setbeamercolor{title separator}{
+  use=progress bar,
+  parent=progress bar
+}
+\setbeamercolor{progress bar in head/foot}{%
+  use=progress bar,
+  parent=progress bar
+}
+\setbeamercolor{progress bar in section page}{
+  use=progress bar,
+  parent=progress bar
+}
+\setbeamercolor{navigation symbols}{
+  fg=white,
+  bg=ign
+}
+\newcommand{\metropolis@block@transparent}{
+  \setbeamercolor{block title}{%
+    use=ign text,
+    fg=ign text.fg,
+    bg=
+  }
+  \setbeamercolor{block body}{
+    bg=
+  }
+}
+\newcommand{\metropolis@block@fill}{
+  \setbeamercolor{block title}{%
+    use=ign text,
+    fg=white,
+    bg=ign text.fg
+  }
+  \setbeamercolor{block body}{
+    use={block title, ign text},
+    bg=block title.bg!5!ign text.bg
+  }
+}
+\setbeamercolor{block title alerted}{%
+    use={block title, alerted text},
+    fg=white,
+    bg=alerted text.fg
+}
+\setbeamercolor{block title example}{%
+    use={block title, example text},
+    fg=white,
+    bg=example text.fg
+}
+\setbeamercolor{block body alerted}{%
+    use=block body,
+    bg=alerted text.fg!10!ign text.bg
+}
+\setbeamercolor{block body example}{%
+    use=block body,
+    bg=example text.fg!10!ign text.bg
+}
+\setbeamercolor{footnote}{fg=black!70}
+\setbeamercolor{footnote mark}{fg=.}
+\setbeamercolor{footline}{fg=black!50}%,bg=ign text.fg}
+\setbeamercolor{bibliography entry author}{fg=, bg=}
+\setbeamercolor{bibliography entry title}{fg=, bg=}
+\setbeamercolor{bibliography entry location}{fg=, bg=}
+\setbeamercolor{bibliography entry note}{fg=, bg=}
+\metropolis@color@setdefaults
+\ProcessPgfPackageOptions{/metropolis/color}
+\mode<all>
+\endinput
+%%
+%% End of file `beamercolorthememetropolis.sty'.

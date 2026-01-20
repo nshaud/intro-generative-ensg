@@ -1,0 +1,54 @@
+\documentclass[usenames,dvipsnames]{beamer}
+\usepackage{fontspec}
+%\setmonofont{Fira Code}
+\usepackage{csquotes}
+\usepackage[french]{babel}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{subcaption}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{appendixnumberbeamer}
+\usepackage{xspace}
+\usepackage{siunitx}
+\usepackage[compatibility=false]{caption}
+\usepackage[toc,page]{appendix}
+\hypersetup{colorlinks=true,
+	    linkcolor=ign,
+	    urlcolor=ign,
+	    }
+\makeatletter
+  \def\beamer@calltheme#1#2#3{%
+    \def\beamer@themelist{#2}
+    \@for\beamer@themename:=\beamer@themelist\do
+    {\usepackage[{#1}]{\beamer@themelocation/#3\beamer@themename}}}
+
+  \def\usefolder#1{
+    \def\beamer@themelocation{#1}
+  }
+  \def\beamer@themelocation{}
+
+\makeatother
+
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+
+\usefolder{./theme}
+\usetheme[numbering=fraction,block=fill,progressbar=frametitle]{metropolis} %Use metropolis theme
+
+\definecolor{bg}{rgb}{0.95,0.95,0.95}
+\setbeamersize{text margin left=8pt,text margin right=8pt}
+
+\newcommand\email[1]{\href{mailto:#1}{\texttt{#1}}}
+
+\newcommand\eg{\emph{e.g.}\xspace}
+\newcommand\ie{\emph{i.e.}\xspace}
+\renewcommand\P{\mathbb{P}}
